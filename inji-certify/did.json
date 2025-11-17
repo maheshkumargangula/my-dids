@@ -6,16 +6,16 @@
   "id": "did:web:maheshkumargangula.github.io:my-dids:inji-certify",
   "verificationMethod": [
     {
-      "id": "did:web:maheshkumargangula.github.io:my-dids:inji-certify#MWZmZmIyYjVjYzYxNTZlNzNkNTk4YjYyMjlkMmVlYTQyYzBmMzU5MWVlMA",
+      "id": "did:web:maheshkumargangula.github.io:my-dids:inji-certify#N2ZmYjQwNWNhZmVjMjU2NzJiZmVlNjM0MmIzMmQzNmYyMTc3OTgyMGViOA",
       "type": "Ed25519VerificationKey2020",
       "controller": "did:web:maheshkumargangula.github.io:my-dids:inji-certify",
-      "publicKeyMultibase": "z6MkkfBV7rUHHWXcYyQvsWALq1M1hx3QBusXjiCJ4L3Dp5d1"
+      "publicKeyMultibase": "z6MkvM4B3aM6CXBMasuHXHfY3Y4gxHEy8b68HF7VyGRaPNkK"
     }
   ],
   "authentication": [
-    "did:web:maheshkumargangula.github.io:my-dids:inji-certify#MWZmZmIyYjVjYzYxNTZlNzNkNTk4YjYyMjlkMmVlYTQyYzBmMzU5MWVlMA"
+    "did:web:maheshkumargangula.github.io:my-dids:inji-certify#N2ZmYjQwNWNhZmVjMjU2NzJiZmVlNjM0MmIzMmQzNmYyMTc3OTgyMGViOA"
   ],
   "assertionMethod": [
-    "did:web:maheshkumargangula.github.io:my-dids:inji-certify#MWZmZmIyYjVjYzYxNTZlNzNkNTk4YjYyMjlkMmVlYTQyYzBmMzU5MWVlMA"
+    "did:web:maheshkumargangula.github.io:my-dids:inji-certify#N2ZmYjQwNWNhZmVjMjU2NzJiZmVlNjM0MmIzMmQzNmYyMTc3OTgyMGViOA"
   ]
 }
